@@ -8,5 +8,14 @@ package-lock.json
 # Environment
 .env
 
+# Build / coverage
+dist
+coverage
+
+# Arquivos de trabalho (não versionar)
+PLAN.MD
+AGENTS.MD
+CLAUDE.MD
+
 # MISC
 .DS_Store
